@@ -1,0 +1,103 @@
+.TOP_menu_txt {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #000;
+    text-decoration: none;
+    white-space: nowrap
+}
+
+a.TOP_menu_txt:hover {
+    color: #666;
+    text-decoration: underline
+}
+
+.TOP_FORM_txt {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #f33400;
+    font-weight: 700;
+    text-decoration: blink
+}
+
+.TOP_FORM_campo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #999;
+    height: 18px;
+    line-height: 11px
+}
+
+.TOP_FORM_pulsante {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #fff;
+    background-color: #f33400;
+    height: 18px;
+    line-height: 11px;
+    font-weight: 700;
+    padding-right: 5px;
+    padding-left: 5px;
+    padding-top: 1px;
+    text-transform: uppercase
+}
+
+.TOP_FORM_bordo {
+    border: 1px solid #d8d8d8;
+    background-color: #e3e2e3
+}
+
+.top_sfondo {
+    background-image: url(images/top/top_sfondo.gif);
+    background-repeat: repeat-x;
+    background-position: bottom
+}
+
+a.buttonOrangeSmall {
+    background: url(../../Images/bg-button-orange-a-small.png)no-repeat 100% 0;
+    color: #fff;
+    display: inline-block;
+    font-family: Verdana;
+    font-size: 11px;
+    font-weight: 700;
+    height: 19px;
+    margin: 0 auto;
+    padding-right: 19px;
+    text-decoration: none;
+    cursor: pointer
+}
+
+a.buttonOrangeSmall span {
+    background: url(../../Images/bg-button-orange-span-small.png)no-repeat;
+    display: inline-block;
+    line-height: 13px;
+    padding: 3px 0 3px 14px
+}
+
+.ui-widget-header {
+    background: url(/image_main/modal-header-bg.png);
+    border: 1px solid #dadada
+}
+
+.ui-widget-content {
+    border: 6px solid #6a6a6a;
+    border-radius: 6px
+}
+
+.ui-dialog .ui-dialog-titlebar-close {
+    margin-top: -12px;
+    margin-right: 5px
+}
+
+.ui-widget-header .ui-icon {
+    background-image: url(/image_main/modal-close.png);
+    background-position: 100%;
+    height: 21px;
+    width: 20px
+}
+
+.ui-state-hover,
+.ui-widget-content .ui-state-hover,
+.ui-state-focus,
+.ui-widget-content .ui-state-focus {
+    border: none
+}

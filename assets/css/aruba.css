@@ -1,0 +1,1324 @@
+a img,
+fieldset {
+    border: 0
+}
+
+#ctl00_BancaSellaLogo,
+#ctl00_AmazonPaySquareLogo,
+#RemenberMe,
+.dyf_center_aligned {
+    text-align: center
+}
+
+.dyf_up_right_content_step_title,
+.dyf_up_right_title span {
+    font-style: oblique;
+    font-weight: 700
+}
+
+.ErrorMessageDefault,
+.SpeechShown {
+    visibility: hidden
+}
+
+div.dyf_tre_colonne a img {
+    max-width: 175px;
+    max-height: 69px;
+    vertical-align: middle
+}
+
+div.dyf_tre_colonne input {
+    width: 175px;
+    height: 69px
+}
+
+div.dyf_tre_colonne a {
+    text-decoration: none;
+    line-height: 69px
+}
+
+div.dyf_tre_colonne #ctl00_ContentPlaceHolder1_CCLogos {
+    width: 195px;
+    height: 68px;
+    max-width: 195px;
+    min-height: 68px;
+    overflow: hidden
+}
+
+div.dyf_tre_colonne #ctl00_ContentPlaceHolder1_CCLogos img {
+    height: 65px;
+    max-height: 65px;
+    max-width: 175px;
+    text-align: center;
+    vertical-align: middle;
+    width: 175px
+}
+
+#dyfSceltaLingua {
+    color: #039ee0;
+    padding-left: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none
+}
+
+#ctl00_divblock1 {
+    display: inline-block;
+    max-height: 80px;
+    float: left;
+    text-align: left;
+    width: 33%;
+    line-height: 60px
+}
+
+#ctl00_divblock1 img {
+    max-height: 110px;
+    max-width: 314px;
+    vertical-align: middle
+}
+
+#ctl00_divblock1 p {
+    padding: 1em
+}
+
+#ctl00_BancaSellaLogo,
+#ctl00_AmazonPaySquareLogo {
+    margin: 13px auto 0;
+    display: block;
+    vertical-align: top;
+    max-width: 33%;
+    width: 33%
+}
+
+#dyfSceltaLingua img {
+    margin-bottom: -2px
+}
+
+.dyf_cont_metodo .dyf_tre_colonne {
+    background-image: url(../../images/icon_arrowhead_progressBar_next.svg);
+    background-repeat: no-repeat;
+    background-position: 200px
+}
+
+.dyf_cont_metodo .dyf_tre_colonne:hover {
+    background-image: none
+}
+
+.dyf_light_gray {
+    color: #82827e !important
+}
+
+.dyf_header,
+body {
+    text-align: left
+}
+
+body {
+    min-height: 650px;
+    font-family: Helvetica !important
+}
+
+#OldBrowser {
+    display: none
+}
+
+#loadingwheel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-left: -30.5px
+}
+
+#loadingCanvas {
+    margin-top: -50px;
+    margin-left: -75px;
+    width: 100px;
+    height: 100px
+}
+
+#loadingArrow {
+    height: 60px;
+    left: 21%;
+    position: relative;
+    top: -3%;
+    width: 60px
+}
+
+#canvasbox {
+    display: block;
+    height: 100px;
+    left: 50%;
+    margin-left: -60px;
+    margin-top: 0;
+    position: absolute;
+    top: 60%;
+    width: 100px
+}
+
+#RememberMeLink {
+    display: inline-block;
+    color: #000;
+    height: 18px;
+    width: 18px
+}
+
+#RememberMeLink img {
+    width: 18px;
+    vertical-align: text-top
+}
+
+#aspnetForm {
+    margin: 0 !important;
+    padding: 0 !important
+}
+
+#Main,
+.dyf_menu_scelta_lingua {
+    display: none
+}
+
+#cookieDisclaimer {
+    clear: both;
+    color: #dfe0e1;
+    display: block;
+    font-size: .8em;
+    margin: 0 auto;
+    padding: .5em;
+    position: relative;
+    text-align: left;
+    width: 100%
+}
+
+#cookieDisclaimer a {
+    text-decoration: none;
+    color: #dfe0e1
+}
+
+#ctl00_dyf_scelta_lingua_cont {
+    float: right;
+    margin-top: -28px;
+    margin-right: 20px;
+    display: block;
+    max-width: 25%
+}
+
+#dyf_logo_merchant {
+    max-width: 240px;
+    max-height: 80px
+}
+
+.dyf_spalla {
+    float: left;
+    width: 210px;
+    margin-right: 22px
+}
+
+.dyf_spalla_header {
+    margin-top: 25px;
+    height: 25px;
+    text-align: center;
+    font-size: 21px;
+    text-transform: uppercase;
+    color: #7fb2c9
+}
+
+.dyf_spalla_inner {
+    background-color: #039ee0;
+    border-radius: 5px;
+    padding: 16px;
+    text-align: left
+}
+
+.dyf_spalla_inner>div {
+    color: #003e60;
+    font-size: 14px;
+    margin-bottom: 14px
+}
+
+.dyf_spalla_white {
+    color: #fff !important;
+    word-wrap: break-word
+}
+
+#ctl00_lblCurrencyValue {
+    font-size: 28px
+}
+
+#ctl00_lblAmountValue {
+    font-size: 28px;
+    font-weight: 700
+}
+
+#dyf_spalla_codice_ordine,
+#dyf_spalla_esercente {
+    font-size: 16px !important
+}
+
+.dyf_menu_scelta_lingua {
+    position: absolute;
+    top: 57px;
+    width: 75px;
+    background-color: #a5a5a5;
+    padding: 5px 15px
+}
+
+.dyf_menu_scelta_lingua>div {
+    line-height: 26px;
+    font-size: 12px;
+    color: #fff
+}
+
+.dyf_menu_scelta_lingua>div img {
+    margin-bottom: -2px
+}
+
+.dyf_content {
+    float: left;
+    width: 710px;
+    height: 400px
+}
+
+.dyf_content_inner {
+    width: 700px;
+    margin: 50px auto 0;
+    border-top: 1px solid #ccc
+}
+
+.processStepDone,
+.processStepNow {
+    border-top: 3px solid #039ee0;
+    margin-top: -2px
+}
+
+.processStep {
+    padding-left: 1.5px;
+    padding-right: 1.5px;
+    float: left;
+    font-size: 14px !important
+}
+
+.processStepIdeal {
+    padding-left: 5px;
+    padding-right: 5px
+}
+
+.processStepDone {
+    color: #333;
+    padding-top: 6px
+}
+
+.processStepNext {
+    color: #82827e;
+    padding-top: 10px;
+    margin-top: -2px
+}
+
+.processStepNow {
+    color: #039ee0;
+    font-weight: 700;
+    padding-top: 6px
+}
+
+#processStepReceipt.processStepNow {
+    padding-left: 3px;
+    padding-right: 3px
+}
+
+.dyf_clearall {
+    clear: both;
+    height: 0;
+    width: 100%
+}
+
+.dyf_alignleft {
+    text-align: left
+}
+
+.dyf_titolo_metodo {
+    margin-top: 25px;
+    font-size: 19px;
+    margin-bottom: 25px
+}
+
+.CCMethodTitle {
+    display: none
+}
+
+.dyf_cont_metodo {
+    width: 100%;
+    margin: 10px 0;
+    border-bottom: 1px dashed #039ee0
+}
+
+.dyf_tre_colonne {
+    width: 31%;
+    margin-left: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    float: left;
+    background-color: #e5e5da;
+    padding: 10px 0;
+    border-radius: 4px;
+    text-align: center;
+    height: 69px
+}
+
+.dyf_tre_colonne:hover {
+    background-color: #b3e2f6
+}
+
+.dyf_btn,
+.dyf_btn_def,
+.dyf_btn_next {
+    margin-top: 18px;
+    margin-bottom: 15px;
+    width: 185px;
+    border-radius: 3px;
+    padding-top: 18px;
+    padding-bottom: 15px;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    text-decoration: none
+}
+
+.dyf_btn {
+    background-image: url(../../images/icon_arrowhead_back.svg);
+    background-position: 15px;
+    background-color: #f2f3f4;
+    color: #006498;
+    float: left
+}
+
+.dyf_btn:hover {
+    color: #006498;
+    background-color: #dde6ed
+}
+
+.dyf_btn_next {
+    color: #fff;
+    background-color: #006498;
+    float: right;
+    background-image: url(../../images/icon_arrowhead_main.svg);
+    background-position: 150px
+}
+
+.dyf_btn_next:hover {
+    color: #fff;
+    background-color: #3ba1bc
+}
+
+div.dyf_btn_next input {
+    margin-top: -4px;
+    background: 0 0;
+    cursor: pointer
+}
+
+.dyf_btn_def {
+    color: #fff;
+    background-color: #198e1e;
+    float: right
+}
+
+.dyf_btn_def:hover {
+    color: #fff;
+    background-color: #04af04
+}
+
+.dyf_btn_def a,
+.dyf_btn_def button {
+    text-decoration: none;
+    color: #fff;
+    display: block
+}
+
+.dyf_btn_def button {
+    background-color: #198e1e;
+    padding-top: 16px;
+    padding-bottom: 15px
+}
+
+#dyf_img_credit {
+    margin-bottom: -20px;
+    margin-left: 14px;
+    max-height: 80px
+}
+
+#imgCardLogo {
+    height: 20px;
+    max-height: 20px
+}
+
+.dyf_cont_metodo_carta {
+    background-color: #e8e8e2;
+    margin: 10px auto;
+    width: 670px;
+    padding: 24px 0 6px
+}
+
+.dyf_label_pagamento_carta {
+    width: 40%;
+    float: left;
+    text-align: right;
+    padding-top: 13px
+}
+
+.dyf_select_scadenza {
+    font-size: 12px;
+    color: #000
+}
+
+.dyf_label_cvv_carta_cont {
+    padding-top: 2px !important
+}
+
+.dyf_label_text_pagamento_carta {
+    font-size: 14px;
+    margin-right: 10px
+}
+
+.dyf_label_cvv_explain_carta {
+    font-size: 14px;
+    margin-right: 20px;
+    display: block
+}
+
+.dyf_not_mandatory_label {
+    color: grey
+}
+
+.dyf_mandatory_label {
+    color: #4d4d4d;
+    font-weight: 700
+}
+
+.dyf_riga_pagamento_carta {
+    margin-bottom: 18px
+}
+
+.dyf_cont_input_pagamento_carta {
+    width: 30%;
+    float: left
+}
+
+.dyf_cont_input_pagamento_carta_inner {
+    border-radius: 3px;
+    background-color: #fff;
+    padding: 10px 11px
+}
+
+::-webkit-input-placeholder {
+    color: #cbcbcb;
+    font-style: oblique
+}
+
+:-moz-placeholder {
+    color: #cbcbcb;
+    font-style: oblique
+}
+
+::-moz-placeholder {
+    color: #cbcbcb;
+    font-style: oblique
+}
+
+:-ms-input-placeholder {
+    color: #cbcbcb;
+    font-style: oblique;
+    opacity: .2
+}
+
+.dyf_cont_input_pagamento_carta_inner input[type=password],
+.dyf_cont_input_pagamento_carta_inner input[type=text] {
+    border: none;
+    font-size: 15px;
+    outline: 0;
+    width: 95%;
+    color: #000
+}
+
+.dyf_cont_input_pagamento_carta_inner_focused {
+    border-width: 2px !important
+}
+
+.dyf_not_mandatory_cont_input {
+    border: 1px solid #b2b2b2
+}
+
+.dyf_mandatory_cont_input {
+    border: 1px solid #000;
+    font-weight: 700
+}
+
+.dyf_cont_select_pagamento_carta_inner,
+.dyf_label_scadenza_carta_cont {
+    padding-top: 0 !important
+}
+
+.dyf_input_intestatario_carta,
+.dyf_input_numero_carta {
+    width: 170px
+}
+
+.dyf_input_cvv_carta {
+    width: 60px;
+    float: left;
+    overflow: hidden
+}
+
+.dyf_input_email_carta {
+    width: 300px
+}
+
+.dyf_mandatory_msg {
+    width: 670px;
+    margin: 0 auto;
+    font-size: 14px;
+    color: #4d4d4d
+}
+
+.fancybox_privacy_link_cont {
+    margin-top: 20px;
+    text-align: center;
+    margin-bottom: 20px
+}
+
+#ctl00_ContentPlaceHolder1_idLink,
+.fancybox_privacy_link_cont a {
+    font-size: 13px;
+    text-decoration: underline;
+    color: #4d4d4d;
+    margin-left: 10px
+}
+
+.dyf_cvv_explain {
+    margin-left: 35px;
+    padding-left: 15px;
+    padding-top: 15px;
+    width: 350px
+}
+
+#fancybox-cvv-link {
+    font-size: 12px !important
+}
+
+#fancybox-cvv,
+#fancybox-hype,
+#fancybox-privacy {
+    width: 630px
+}
+
+.dyf-privacy-title {
+    font-size: 21px;
+    color: #4d4d4d;
+    margin-bottom: 26px;
+    margin-top: 30px
+}
+
+.dyf-cvv-content,
+.dyf-hype-content,
+.dyf-privacy-content {
+    font-size: 14px;
+    line-height: 21px;
+    color: #4d4d4d;
+    margin: 0 auto 40px;
+    width: 530px
+}
+
+.dyf-cvv-content {
+    margin-top: 40px !important
+}
+
+#fancybox-confirm {
+    width: 430px;
+    padding-top: 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+    min-height: 25px
+}
+
+#fancybox-confirm-1,
+#fancybox-confirm-2,
+#fancybox-confirm-2VBV {
+    color: #039ee0
+}
+
+#fancybox-confirm-1 {
+    font-size: 18px
+}
+
+#fancybox-confirm-2 {
+    font-size: 13px;
+    margin-top: 7px
+}
+
+#fancybox-confirm-2VBV {
+    font-size: 1.2em
+}
+
+#fancybox-confirm-2VBV p {
+    margin-bottom: 7px;
+    text-align: center
+}
+
+#3d_logo {
+    max-height: 117px
+}
+
+.dyf_titolo_summary {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    color: #006498;
+    font-size: 18px
+}
+
+.dyf_row_summary {
+    border-bottom: 1px dotted #4d4d4d
+}
+
+.dyf_row_summary_key {
+    padding: 15px 0 14px;
+    width: 350px;
+    float: left;
+    font-size: 14px;
+    color: #4d4d4d
+}
+
+.dyf_row_summary_key>span {
+    padding-left: 0
+}
+
+.dyf_cont_ricevuta .dyf_row_summary_key {
+    width: 270px
+}
+
+.dyf_row_summary_value {
+    padding: 15px 0 14px;
+    width: 265px;
+    float: left;
+    font-size: 14px;
+    color: #000;
+    font-weight: 700;
+    line-height: 18px;
+    word-wrap: break-word
+}
+
+.dyf_row_summary_duplicato_key {
+    width: 245px !important
+}
+
+.dyf_cont_ricevuta .dyf_row_summary_value {
+    width: 345px
+}
+
+.dyf_row_summary_value_old {
+    width: 195px !important;
+    font-weight: 400 !important
+}
+
+.dyf_row_summary_value_actual {
+    width: 175px !important;
+    color: #f95c3d !important
+}
+
+.dyf_cont_ricevuta,
+.dyf_cont_summary {
+    width: 615px;
+    margin: 0 auto !important
+}
+
+.dyf_summary_explain {
+    margin-top: 12px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: #4d4d4d;
+    line-height: 18px
+}
+
+.dyf_summary_explain_top {
+    margin-bottom: 12px !important;
+    font-size: 15px !important
+}
+
+.dyf_summary_explain>div {
+    margin-bottom: 7px
+}
+
+.dyf_paga_message {
+    margin-bottom: 16px;
+    text-align: center
+}
+
+.dyf_paga_message span {
+    color: #198e1e
+}
+
+.dyf_paga_message_normal {
+    font-size: 22px
+}
+
+.dyf_paga_message_euro_sign {
+    font-size: 28px
+}
+
+.dyf_paga_message_euro_amount {
+    font-size: 28px;
+    font-weight: 700
+}
+
+.dyf_titolo_ricevuta {
+    margin: 22px auto;
+    text-align: center;
+    width: 630px !important;
+    position: relative
+}
+
+.cont_icon_print {
+    position: absolute;
+    top: 2px;
+    right: 10px
+}
+
+.dyf_titolo_ricevuta span {
+    color: #000
+}
+
+.dyf_importo_message_normal {
+    font-size: 22px;
+    color: #787878 !important
+}
+
+.dyf_importo_message_euro_sign {
+    font-size: 28px
+}
+
+.dyf_importo_message_euro_amount {
+    font-size: 28px;
+    font-weight: 700
+}
+
+.dyf_label_pagamento_carta span.Error {
+    color: #f95c3d !important
+}
+
+.dyf_cont_input_pagamento_carta_inner.Error {
+    border-color: #f95c3d !important
+}
+
+.dyf-example-msg {
+    margin: 10px auto
+}
+
+.processStepBonifico {
+    width: 160px
+}
+
+.dyf_bonifico_explain {
+    margin-top: 30px
+}
+
+.dyf_cont_bonifico {
+    width: 615px;
+    margin: 10px auto
+}
+
+.dyf_cont_bonifico_inner {
+    background-color: #e8e8e2;
+    margin-bottom: 30px;
+    padding: 25px 0
+}
+
+.dyf_bonifico_first,
+.dyf_bonifico_second {
+    float: left;
+    width: 50%
+}
+
+.dyf_bonifico_label_cont {
+    float: left;
+    width: 35%;
+    text-align: right;
+    padding-top: 10px
+}
+
+.dyf_bonifico_label_cont span {
+    padding-right: 5px;
+    color: #4d4d4d;
+    font-size: 15px;
+    font-weight: 700
+}
+
+.dyf_paga_up_claim,
+.dyf_up_right_title,
+.dyf_up_topay {
+    color: #039ee0;
+    text-align: center
+}
+
+.dyf_bonifico_input_cont {
+    float: left
+}
+
+.dyf_bonifico_input_cont_inner {
+    border-radius: 3px;
+    background-color: #fff;
+    padding: 10px 11px 5px;
+    border: 1px solid #000
+}
+
+.dyf_bonifico_input_cont_inner input[type=password],
+.dyf_bonifico_input_cont_inner input[type=text] {
+    border: 0;
+    font-size: 15px;
+    width: 98%
+}
+
+.dyf_bonifico_input_cont_inner input[type=password] {
+    width: 60% !important
+}
+
+.dyf_bonifico_input_cont_inner img {
+    margin-bottom: -6px
+}
+
+.dyf_bonifico_input_cont_inner_focused {
+    border-width: 2px !important
+}
+
+.dyf_paga_up_claim {
+    font-size: 24px;
+    margin-top: 20px
+}
+
+.dyf_cont_up_inner {
+    background-color: #e8e8e2;
+    margin-bottom: 30px;
+    padding: 25px 0
+}
+
+.dyf_up_left_cont {
+    float: left;
+    width: 210px
+}
+
+.dyf_up_left_cont_inner {
+    margin-left: 22px;
+    border: 2px solid #039ee0;
+    border-radius: 3px
+}
+
+.dyf_up_left_title {
+    background-color: #039ee0;
+    border-radius: 3px 3px 0 0;
+    padding: 5px 5px 3px
+}
+
+.dyf_up_left_content {
+    text-align: center;
+    background-color: #fff
+}
+
+.dyf_up_topay {
+    font-size: 22px;
+    font-weight: 700;
+    padding-top: 10px
+}
+
+.dyf_up_topay span {
+    font-weight: 400
+}
+
+.dyf_qrcode_img {
+    width: 160px
+}
+
+.dyf_up_right_cont {
+    float: left;
+    width: 460px
+}
+
+.dyf_up_right_title {
+    padding-top: 55px;
+    font-size: 20px;
+    margin-bottom: 16px
+}
+
+.dyf_up_right_content_step {
+    margin-bottom: 16px;
+    margin-left: 170px;
+    width: 290px
+}
+
+.dyf_up_right_content_step_title {
+    font-size: 14px;
+    color: #4d4d4d;
+    border-bottom: 1px solid #b2b2b2;
+    padding-left: 0;
+    padding-bottom: 3px
+}
+
+.dyf_up_right_content_step_content {
+    font-size: 13px;
+    color: #4d4d4d;
+    line-height: 18px;
+    padding-left: 8px;
+    padding-top: 3px
+}
+
+.dyf_cont_mybank {
+    width: 630px;
+    margin: 0 auto
+}
+
+.dyf_mybank_explain {
+    color: #4d4d4d;
+    font-size: 14px;
+    margin-top: 40px;
+    line-height: 18px
+}
+
+.dyf_mybank_explain_title {
+    text-align: center
+}
+
+.dyf_mybank_explain_content {
+    font-size: 12px
+}
+
+.dyf_cont_mybank_inner {
+    background-color: #e8e8e2;
+    margin-bottom: 30px;
+    height: 50px;
+    padding: 25px 0
+}
+
+.dyf_mybank_input {
+    width: 300px
+}
+
+.link_print {
+    color: #000;
+    font-size: 15px;
+    text-decoration: underline
+}
+
+.img_print {
+    margin-bottom: -10px
+}
+
+.no-bg-image {
+    background-image: none !important
+}
+
+#dyf-torna-al-negozio {
+    float: none;
+    margin: 18px auto !important;
+    text-transform: none;
+    padding-left: 30px;
+    padding-right: 30px
+}
+
+.ErrorMessage,
+.SuccessMessage {
+    font-size: 16px !important;
+    text-align: center !important;
+    padding: 18px 80px 16px !important;
+    border-bottom-width: 0 !important
+}
+
+.ErrorMessageCarta {
+    padding: 18px 0 16px !important;
+    width: 670px !important
+}
+
+.ErrorMessage {
+    color: #f95c3d !important;
+    background-color: #f4e2d9 !important;
+    background-image: url(../../images/icon_attention.svg);
+    background-position: 10%;
+    background-repeat: no-repeat
+}
+
+.ErrorMessage span {
+    display: block !important;
+    padding-left: 15%;
+    padding-right: 13%
+}
+
+#ErrorBox span {
+    margin-left: 100px !important;
+    width: 80% !important
+}
+
+#ctl00_ContentPlaceHolder1_ErrorBox br {
+    margin-top: 5px
+}
+
+.SuccessMessage:before {
+    content: url(../../images/icon_ok.svg);
+    position: relative;
+    top: 3px;
+    height: 22px !important
+}
+
+.SuccessMessage {
+    background-color: #ddedd1 !important;
+    color: #198e1e !important
+}
+
+.decorateMenu,
+.linkButton {
+    color: inherit;
+    text-decoration: none
+}
+
+#ctl00_BancaSellaLoadingLogo,
+#ctl00_AmazonPayLoadingLogo {
+    margin-top: -20px;
+    margin-bottom: 150px
+}
+
+#fancybox-confirm-1 img {
+    height: 117px
+}
+
+.RedirAlert {
+    display: inline-block;
+    font-weight: 700;
+    margin-bottom: 10px
+}
+
+@media all and (max-width:1023px) {
+    .dyf_header,
+    .dyf_main {
+        width: 718px;
+        margin: 0 auto;
+        padding: 0 25px
+    }
+    #dyf_logo_sella {
+        height: 40px;
+        width: 180px
+    }
+    #dyf_logo_amazon {
+        max-width: 180px
+    }
+    .dyf_spalla {
+        width: auto;
+        float: none;
+        height: 80px
+    }
+    .dyf_spalla_inner {
+        height: 60px
+    }
+    .dyf_spalla_inner>div {
+        float: left;
+        width: 33.33%;
+        text-align: center
+    }
+}
+
+@media all and (min-width:1024px) {
+    .dyf_header,
+    .dyf_main {
+        width: 944px;
+        margin: 0 auto;
+        padding: 0 40px;
+        text-align: center
+    }
+    #dyf_logo_sella {
+        width: 180px;
+        height: 40px
+    }
+    #dyf_logo_amazon {
+        max-width: 180px
+    }
+}
+
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) {
+    #dyf-torna-al-negozio {
+        position: relative;
+        bottom: 18px;
+        margin-top: 36px !important
+    }
+}
+
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:landscape) {
+    .dyf_header,
+    .dyf_main {
+        width: 944px !important;
+        margin: 0 auto !important;
+        padding: 0 40px !important
+    }
+    #dyf_logo_sella {
+        height: 40px;
+        width: 180px
+    }
+    #dyf_logo_amazon {
+        max-width: 180px
+    }
+    .dyf_spalla {
+        float: left !important;
+        width: 210px !important;
+        margin-right: 22px !important
+    }
+    .dyf_spalla_inner {
+        height: 180px !important
+    }
+    .dyf_spalla_inner>div {
+        float: none !important;
+        width: 100% !important;
+        text-align: left !important
+    }
+}
+
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+    .dyf_content {
+        margin-top: 10px
+    }
+    .dyf_header,
+    .dyf_main {
+        width: 718px !important;
+        margin: 0 auto !important;
+        padding: 0 25px !important
+    }
+    .dyf_spalla {
+        width: 98% !important;
+        float: none !important;
+        height: 80px !important
+    }
+    .dyf_spalla_inner {
+        height: 50px !important
+    }
+    .dyf_spalla_inner>div {
+        float: left !important;
+        width: 33.33% !important;
+        text-align: center !important
+    }
+    #dyf_logo_sella {
+        height: 40px;
+        width: 180px
+    }
+    #dyf_logo_amazon {
+        max-width: 180px
+    }
+    .dyf_content_inner {
+        margin-top: 0 !important
+    }
+}
+
+select {
+    height: 36px;
+    border-radius: 3px;
+    border-color: #000
+}
+
+.SpeechShown {
+    display: none
+}
+
+h1.mute,
+h2.mute,
+h3.mute {
+    display: inline;
+    font-size: inherit;
+    font-weight: inherit
+}
+
+#RemenberMe,
+.hideMenu {
+    display: none
+}
+
+.decorateMenu {
+    border: 0;
+    margin-top: 4px
+}
+
+#ctl00_ContentPlaceHolder1_idLinkRememberMe {
+    vertical-align: sub
+}
+
+#ctl00_ContentPlaceHolder1_btnProcedi {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase
+}
+
+.linkButton {
+    font-size: 14px
+}
+
+@keyframes scrollDown {
+    from {
+        top: 0
+    }
+    to {
+        top: 10px
+    }
+}
+
+#ctl00_ContentPlaceHolder1_btnProceed {
+    background-color: #198e1e
+}
+
+#ctl00_ContentPlaceHolder1_btnProceed:hover {
+    background-color: #04af04
+}
+
+#DCCFieldset {
+    font-size: 14px;
+    margin-left: 1.4em;
+    margin-right: 1.4em;
+    margin-top: 10px
+}
+
+.ReceiptButtonBox,
+.ReceiptButtonBoxHype {
+    width: 33%;
+    clear: both;
+    display: block;
+    float: none
+}
+
+.ReceiptButtonBox {
+    margin: 3em auto 20px
+}
+
+.ReceiptButtonBoxHype {
+    margin: 0 auto 20px
+}
+
+.ReceiptButtonBox div,
+.ReceiptButtonBoxHype div {
+    display: inline-block
+}
+
+.ReceiptButtonBox img,
+.ReceiptButtonBoxHype img {
+    display: inline-block;
+    vertical-align: middle;
+    width: 30px;
+    height: 30px
+}
+
+.ReceiptButtonBox a,
+.ReceiptButtonBoxHype a {
+    text-decoration: none;
+    color: #006498
+}
+
+.AmazonPay {
+    max-height: 40px;
+    margin-top: 20px
+}
+
+#ctl00_ContentPlaceHolder1_imgFidelityCards {
+    max-height: 69px;
+    max-width: 69px;
+    width: 69px;
+    height: 69px;
+    margin-top: 3px
+}
